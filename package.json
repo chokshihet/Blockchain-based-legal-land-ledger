@@ -1,0 +1,18 @@
+{
+  "name": "dmp2-root",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:local": "hardhat run scripts/deploy-claim-registry.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy-claim-registry.js --network sepolia",
+    "deploy:land:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.1.3",
+    "ethers": "^6.16.0",
+    "hardhat": "^2.19.4"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}
